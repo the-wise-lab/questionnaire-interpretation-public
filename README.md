@@ -1,10 +1,6 @@
 # What is “Worry”? Evaluating How Self-report Measures of Clinical Worry Are Interpreted
 
-Mahalia Prater-Fahey<sup>1</sup>\*, Ingrid Martin<sup>1</sup>\*, Marko Dimitrovski<sup>1</sup>\*, Frances Meeten<sup>2,3</sup> & Toby Wise<sup>2</sup>
-
-<sup>1</sup> Department of Neuroimaging, Institute of Psychiatry, Psychology & Neuroscience, King’s College London<br>
-<sup>2</sup> Department of Psychology, Institute of Psychiatry, Psychology & Neuroscience, King’s College London<br>
-<sup>3</sup> South London and Maudsley NHS Foundation Trust, Maudsley Hospital, London
+Mahalia Prater-Fahey\*, Ingrid Martin\*, Marko Dimitrovski\*, Frances Meeten & Toby Wise
 
 \* These authors contributed equally
 
