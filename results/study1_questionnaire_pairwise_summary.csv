@@ -1,0 +1,9 @@
+questionnaire,comparison_type,n,mean_raw_difference,mean_normalised_difference,sd_normalised_difference,ci_low,ci_high,t,dof,p_two_sided,dz,n_high_gt_comparison,prop_high_gt_comparison,prop_equal,prop_high_lt_comparison
+sticsa_cognitive,high_vs_low,46,14.1304,0.47101304347826084,0.254,0.3956,0.5464,12.5763,45,0.0,1.8543,42,0.913,0.0217,0.0652
+sticsa_cognitive,high_vs_problem_solving,46,11.7391,0.3912999999999999,0.2628,0.3133,0.4693,10.0992,45,0.0,1.489,40,0.8696,0.0652,0.0652
+pswq_total,high_vs_low,46,32.7609,0.5118847826086956,0.2806,0.4285,0.5952,12.3708,45,0.0,1.824,44,0.9565,0.0,0.0435
+pswq_total,high_vs_problem_solving,46,23.913,0.3736478260869565,0.2436,0.3013,0.446,10.4042,45,0.0,1.534,42,0.913,0.0217,0.0652
+ptq_total,high_vs_low,46,35.9565,0.5992804347826087,0.2824,0.5154,0.6831,14.3925,45,0.0,2.1221,44,0.9565,0.0,0.0435
+ptq_total,high_vs_problem_solving,46,27.2609,0.4543456521739131,0.2587,0.3775,0.5312,11.913,45,0.0,1.7565,45,0.9783,0.0,0.0217
+rrs_total,high_vs_low,46,21.7826,0.4538021739130434,0.2811,0.3703,0.5373,10.9512,45,0.0,1.6147,42,0.913,0.0,0.087
+rrs_total,high_vs_problem_solving,46,15.3478,0.31975,0.2669,0.2405,0.399,8.1248,45,0.0,1.1979,40,0.8696,0.0,0.1304

@@ -1,0 +1,49 @@
+item,item_text,vignette_type,n,mean,sd
+pswq_item_01,"If I don't have enough time to do everything, I don't worry about it.",high_worry,46,4.1087,1.0161
+pswq_item_01,"If I don't have enough time to do everything, I don't worry about it.",low_worry,46,3.2391,1.3693
+pswq_item_01,"If I don't have enough time to do everything, I don't worry about it.",problem_solving,46,3.7174,1.1088
+pswq_item_02,My worries overwhelm me.,high_worry,46,4.2174,0.8923
+pswq_item_02,My worries overwhelm me.,low_worry,46,1.8913,1.1398
+pswq_item_02,My worries overwhelm me.,problem_solving,46,2.3261,1.1364
+pswq_item_03,I do not tend to worry about things.,high_worry,46,4.7391,0.4915
+pswq_item_03,I do not tend to worry about things.,low_worry,46,3.1304,1.4546
+pswq_item_03,I do not tend to worry about things.,problem_solving,46,3.3913,1.2733
+pswq_item_04,Many situations make me worry.,high_worry,46,3.9783,0.9773
+pswq_item_04,Many situations make me worry.,low_worry,46,2.0217,1.0433
+pswq_item_04,Many situations make me worry.,problem_solving,46,2.4348,1.223
+pswq_item_05,"I know I shouldn't worry about things, but I just cannot help it.",high_worry,46,4.5,0.7226
+pswq_item_05,"I know I shouldn't worry about things, but I just cannot help it.",low_worry,46,2.0217,1.1641
+pswq_item_05,"I know I shouldn't worry about things, but I just cannot help it.",problem_solving,46,2.5217,1.329
+pswq_item_06,When I am under pressure I worry a lot.,high_worry,46,4.2391,0.794
+pswq_item_06,When I am under pressure I worry a lot.,low_worry,46,2.1522,1.192
+pswq_item_06,When I am under pressure I worry a lot.,problem_solving,46,2.4565,1.1295
+pswq_item_07,I am always worrying about something.,high_worry,46,4.2609,0.8282
+pswq_item_07,I am always worrying about something.,low_worry,46,1.8043,1.1278
+pswq_item_07,I am always worrying about something.,problem_solving,46,2.3913,1.3246
+pswq_item_08,I find it easy to dismiss worrisome thoughts.,high_worry,46,4.413,1.1657
+pswq_item_08,I find it easy to dismiss worrisome thoughts.,low_worry,46,2.4783,1.3456
+pswq_item_08,I find it easy to dismiss worrisome thoughts.,problem_solving,46,3.0652,1.1624
+pswq_item_09,"As soon as I finish one task, I start to worry about everything else I have to do.",high_worry,46,3.3696,1.1227
+pswq_item_09,"As soon as I finish one task, I start to worry about everything else I have to do.",low_worry,46,1.8261,0.902
+pswq_item_09,"As soon as I finish one task, I start to worry about everything else I have to do.",problem_solving,46,2.5652,1.2047
+pswq_item_10,I never worry about anything.,high_worry,46,4.7174,0.72
+pswq_item_10,I never worry about anything.,low_worry,46,3.1304,1.2756
+pswq_item_10,I never worry about anything.,problem_solving,46,3.5217,1.2603
+pswq_item_11,"When there is nothing more I can do about a concern, I don't worry about it anymore.",high_worry,46,4.5435,0.8085
+pswq_item_11,"When there is nothing more I can do about a concern, I don't worry about it anymore.",low_worry,46,2.6304,1.2712
+pswq_item_11,"When there is nothing more I can do about a concern, I don't worry about it anymore.",problem_solving,46,3.0,1.3663
+pswq_item_12,I've been a worrier all my life.,high_worry,46,3.9565,1.0741
+pswq_item_12,I've been a worrier all my life.,low_worry,46,1.7826,1.1138
+pswq_item_12,I've been a worrier all my life.,problem_solving,46,2.3696,1.2886
+pswq_item_13,I notice that I have been worrying about things.,high_worry,46,4.5,0.6583
+pswq_item_13,I notice that I have been worrying about things.,low_worry,46,2.0217,1.1641
+pswq_item_13,I notice that I have been worrying about things.,problem_solving,46,2.7391,1.2549
+pswq_item_14,"Once I start worrying, I can't stop.",high_worry,46,4.4783,0.7525
+pswq_item_14,"Once I start worrying, I can't stop.",low_worry,46,1.7391,1.0632
+pswq_item_14,"Once I start worrying, I can't stop.",problem_solving,46,2.3261,1.2659
+pswq_item_15,I worry all the time.,high_worry,46,4.1957,1.0027
+pswq_item_15,I worry all the time.,low_worry,46,1.6304,1.0616
+pswq_item_15,I worry all the time.,problem_solving,46,2.2826,1.2412
+pswq_item_16,I worry about projects until they are done.,high_worry,46,3.913,0.9147
+pswq_item_16,I worry about projects until they are done.,low_worry,46,1.8696,1.1077
+pswq_item_16,I worry about projects until they are done.,problem_solving,46,3.1087,1.2334

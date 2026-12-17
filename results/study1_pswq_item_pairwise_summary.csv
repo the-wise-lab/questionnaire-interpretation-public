@@ -1,0 +1,33 @@
+item,item_text,comparison_type,n,mean_raw_difference,mean_normalised_difference,sd_normalised_difference,ci_low,ci_high,t,dof,p_two_sided,dz,n_high_gt_comparison,prop_high_gt_comparison,prop_equal,prop_high_lt_comparison,p_fdr,rank_by_dz,rank_by_mean_norm_diff
+pswq_item_01,"If I don't have enough time to do everything, I don't worry about it.",high_vs_somatic,46,0.8696,0.21739130434782608,0.4103,0.0955,0.3392,3.5934,45,0.0008,0.5298,28,0.6087,0.1957,0.1957,0.0008,16.0,16.0
+pswq_item_01,"If I don't have enough time to do everything, I don't worry about it.",high_vs_problem_solving,46,0.3913,0.09782608695652174,0.3996,-0.0208,0.2165,1.6605,45,0.1038,0.2448,20,0.4348,0.3478,0.2174,0.1038,16.0,16.0
+pswq_item_02,My worries overwhelm me.,high_vs_somatic,46,2.3261,0.5815217391304348,0.3577,0.4753,0.6877,11.0271,45,0.0,1.6259,39,0.8478,0.1087,0.0435,0.0,7.0,6.0
+pswq_item_02,My worries overwhelm me.,high_vs_problem_solving,46,1.8913,0.47282608695652173,0.3259,0.3761,0.5696,9.841,45,0.0,1.451,40,0.8696,0.1087,0.0217,0.0,3.0,4.0
+pswq_item_03,I do not tend to worry about things.,high_vs_somatic,46,1.6087,0.40217391304347827,0.3854,0.2877,0.5166,7.0771,45,0.0,1.0435,31,0.6739,0.3043,0.0217,0.0,14.0,13.0
+pswq_item_03,I do not tend to worry about things.,high_vs_problem_solving,46,1.3478,0.33695652173913043,0.3342,0.2377,0.4362,6.8375,45,0.0,1.0081,32,0.6957,0.2826,0.0217,0.0,10.0,11.0
+pswq_item_04,Many situations make me worry.,high_vs_somatic,46,1.9565,0.4891304347826087,0.3688,0.3796,0.5986,8.996,45,0.0,1.3264,38,0.8261,0.1304,0.0435,0.0,10.0,10.0
+pswq_item_04,Many situations make me worry.,high_vs_problem_solving,46,1.5435,0.3858695652173913,0.2968,0.2977,0.474,8.8185,45,0.0,1.3002,36,0.7826,0.1957,0.0217,0.0,8.0,9.0
+pswq_item_05,"I know I shouldn't worry about things, but I just cannot help it.",high_vs_somatic,46,2.4783,0.6195652173913043,0.3754,0.5081,0.7311,11.193,45,0.0,1.6503,40,0.8696,0.087,0.0435,0.0,5.0,3.0
+pswq_item_05,"I know I shouldn't worry about things, but I just cannot help it.",high_vs_problem_solving,46,1.9783,0.4945652173913043,0.3555,0.389,0.6001,9.4363,45,0.0,1.3913,39,0.8478,0.1304,0.0217,0.0,6.0,2.0
+pswq_item_06,When I am under pressure I worry a lot.,high_vs_somatic,46,2.087,0.5217391304347826,0.3198,0.4268,0.6167,11.0638,45,0.0,1.6313,42,0.913,0.0435,0.0435,0.0,6.0,8.0
+pswq_item_06,When I am under pressure I worry a lot.,high_vs_problem_solving,46,1.7826,0.44565217391304346,0.3371,0.3455,0.5458,8.9659,45,0.0,1.322,39,0.8478,0.0652,0.087,0.0,7.0,6.0
+pswq_item_07,I am always worrying about something.,high_vs_somatic,46,2.4565,0.6141304347826086,0.3444,0.5118,0.7164,12.0933,45,0.0,1.7831,41,0.8913,0.0652,0.0435,0.0,2.0,5.0
+pswq_item_07,I am always worrying about something.,high_vs_problem_solving,46,1.8696,0.4673913043478261,0.3317,0.3689,0.5659,9.5569,45,0.0,1.4091,38,0.8261,0.1304,0.0435,0.0,4.0,5.0
+pswq_item_08,I find it easy to dismiss worrisome thoughts.,high_vs_somatic,46,1.9348,0.483695652173913,0.4327,0.3552,0.6122,7.5817,45,0.0,1.1179,34,0.7391,0.1739,0.087,0.0,13.0,11.0
+pswq_item_08,I find it easy to dismiss worrisome thoughts.,high_vs_problem_solving,46,1.3478,0.33695652173913043,0.3809,0.2239,0.4501,6.0006,45,0.0,0.8847,34,0.7391,0.1522,0.1087,0.0,13.0,11.0
+pswq_item_09,"As soon as I finish one task, I start to worry about everything else I have to do.",high_vs_somatic,46,1.5435,0.3858695652173913,0.3444,0.2836,0.4882,7.5984,45,0.0,1.1203,36,0.7826,0.1522,0.0652,0.0,12.0,15.0
+pswq_item_09,"As soon as I finish one task, I start to worry about everything else I have to do.",high_vs_problem_solving,46,0.8043,0.20108695652173914,0.3599,0.0942,0.308,3.7899,45,0.0004,0.5588,27,0.587,0.2391,0.1739,0.0004,15.0,14.0
+pswq_item_10,I never worry about anything.,high_vs_somatic,46,1.587,0.3967391304347826,0.3929,0.2801,0.5134,6.8484,45,0.0,1.0097,36,0.7826,0.1087,0.1087,0.0,15.0,14.0
+pswq_item_10,I never worry about anything.,high_vs_problem_solving,46,1.1957,0.29891304347826086,0.3189,0.2042,0.3936,6.3565,45,0.0,0.9372,30,0.6522,0.3261,0.0217,0.0,11.0,13.0
+pswq_item_11,"When there is nothing more I can do about a concern, I don't worry about it anymore.",high_vs_somatic,46,1.913,0.4782608695652174,0.3973,0.3603,0.5962,8.1643,45,0.0,1.2038,37,0.8043,0.087,0.1087,0.0,11.0,12.0
+pswq_item_11,"When there is nothing more I can do about a concern, I don't worry about it anymore.",high_vs_problem_solving,46,1.5435,0.3858695652173913,0.4174,0.2619,0.5098,6.2707,45,0.0,0.9246,31,0.6739,0.2826,0.0435,0.0,12.0,9.0
+pswq_item_12,I've been a worrier all my life.,high_vs_somatic,46,2.1739,0.5434782608695652,0.3387,0.4429,0.6441,10.8821,45,0.0,1.6045,40,0.8696,0.1087,0.0217,0.0,8.0,7.0
+pswq_item_12,I've been a worrier all my life.,high_vs_problem_solving,46,1.587,0.3967391304347826,0.3635,0.2888,0.5047,7.4019,45,0.0,1.0913,36,0.7826,0.1522,0.0652,0.0,9.0,8.0
+pswq_item_13,I notice that I have been worrying about things.,high_vs_somatic,46,2.4783,0.6195652173913043,0.3486,0.5161,0.7231,12.0554,45,0.0,1.7775,40,0.8696,0.1087,0.0217,0.0,3.0,3.0
+pswq_item_13,I notice that I have been worrying about things.,high_vs_problem_solving,46,1.7609,0.44021739130434784,0.2896,0.3542,0.5262,10.3111,45,0.0,1.5203,41,0.8913,0.087,0.0217,0.0,2.0,7.0
+pswq_item_14,"Once I start worrying, I can't stop.",high_vs_somatic,46,2.7391,0.6847826086956522,0.331,0.5865,0.7831,14.0328,45,0.0,2.069,44,0.9565,0.0,0.0435,0.0,1.0,1.0
+pswq_item_14,"Once I start worrying, I can't stop.",high_vs_problem_solving,46,2.1522,0.5380434782608695,0.3495,0.4343,0.6418,10.442,45,0.0,1.5396,41,0.8913,0.0652,0.0435,0.0,1.0,1.0
+pswq_item_15,I worry all the time.,high_vs_somatic,46,2.5652,0.6413043478260869,0.3714,0.531,0.7516,11.7118,45,0.0,1.7268,43,0.9348,0.0217,0.0435,0.0,4.0,2.0
+pswq_item_15,I worry all the time.,high_vs_problem_solving,46,1.913,0.4782608695652174,0.3409,0.377,0.5795,9.5164,45,0.0,1.4031,38,0.8261,0.1304,0.0435,0.0,5.0,3.0
+pswq_item_16,I worry about projects until they are done.,high_vs_somatic,46,2.0435,0.5108695652173914,0.3612,0.4036,0.6181,9.5938,45,0.0,1.4145,40,0.8696,0.087,0.0435,0.0,9.0,9.0
+pswq_item_16,I worry about projects until they are done.,high_vs_problem_solving,46,0.8043,0.20108695652173914,0.34,0.1001,0.3021,4.0111,45,0.0002,0.5914,29,0.6304,0.2174,0.1522,0.0002,14.0,14.0

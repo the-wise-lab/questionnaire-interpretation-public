@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pswq-interpretation"
+version = "0.1.0"
+description = "Analysis of the PSWQ Interpretation study"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "seaborn",
+    "pingouin",
+    "pyfonts",
+    "rich",
+]
+
+[project.scripts]
+analyse = "analysis.analyse:main"
+
+[dependency-groups]
+dev = ["ruff", "pytest"]
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["analysis"]

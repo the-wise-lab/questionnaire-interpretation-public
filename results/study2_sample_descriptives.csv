@@ -1,0 +1,29 @@
+measure,level,condition,n,percent,value
+sample,records in raw file,all,150,,
+sample,unique participant codes in raw file,all,150,,
+sample,participants with task data,all,150,,
+sample,retained,all,126,,
+comprehension check attempts,1,all,123,97.61904761904762,
+comprehension check attempts,2,all,3,2.380952380952381,
+attention checks failed (after completeness steps),PSWQ,all,19,12.751677852348994,
+attention checks failed (after completeness steps),PTQ,all,6,4.026845637583893,
+attention checks failed (after completeness steps),RRS,all,4,2.684563758389262,
+comprehension check attempts,1,worry,59,96.72131147540983,
+comprehension check attempts,2,worry,2,3.278688524590164,
+attention checks failed (after completeness steps),PSWQ,worry,11,14.864864864864865,
+attention checks failed (after completeness steps),PTQ,worry,3,4.054054054054054,
+attention checks failed (after completeness steps),RRS,worry,2,2.7027027027027026,
+comprehension check attempts,1,anhedonia,64,98.46153846153847,
+comprehension check attempts,2,anhedonia,1,1.5384615384615385,
+attention checks failed (after completeness steps),PSWQ,anhedonia,8,10.666666666666666,
+attention checks failed (after completeness steps),PTQ,anhedonia,3,4.0,
+attention checks failed (after completeness steps),RRS,anhedonia,2,2.6666666666666665,
+completion time (minutes),median,all,126,,6.219166666666666
+completion time (minutes),lower quartile,all,126,,5.095833333333333
+completion time (minutes),upper quartile,all,126,,8.305416666666666
+completion time (minutes),median,worry,61,,6.296666666666667
+completion time (minutes),lower quartile,worry,61,,5.388333333333334
+completion time (minutes),upper quartile,worry,61,,8.851666666666667
+completion time (minutes),median,anhedonia,65,,6.03
+completion time (minutes),lower quartile,anhedonia,65,,5.0616666666666665
+completion time (minutes),upper quartile,anhedonia,65,,7.67

@@ -1,0 +1,19 @@
+analysis_type,vignette_type,vignette_label,n,cutoff,mean_pswq_total,sd_pswq_total,mean_difference_from_cutoff,t,dof,p_unc,effect_size,bf10,bf01,posterior_mean,posterior_ci_low,posterior_ci_high,p_mu_ge_cutoff,p_mu_lt_cutoff,n_at_or_above_cutoff,proportion_at_or_above_cutoff,ci_low,ci_high
+mean_vs_cutoff,high_worry,Clinical worry,46,45,68.1304,8.6836,23.1304,18.066,45.0,0.0,2.6637,1.357897060154571e+19,0.0,68.1304,65.5517,70.7091,1.0,0.0,,,,
+cutoff_proportion,high_worry,Clinical worry,46,45,,,,,,,,,,,,,,,46.0,1.0,0.9229,1.0
+mean_vs_cutoff,low_worry,Somatic symptoms,46,45,35.3696,14.3873,-9.6304,-4.5399,45.0,0.0,0.6694,521.3535,0.0019,35.3696,31.0971,39.6421,0.0,1.0,,,,
+cutoff_proportion,low_worry,Somatic symptoms,46,45,,,,,,,,,,,,,,,10.0,0.2174,0.1226,0.3557
+mean_vs_cutoff,problem_solving,Problem solving,46,45,44.2174,15.2489,-0.7826,-0.3481,45.0,0.7294,0.0513,0.1694,5.9036,44.2174,39.689,48.7458,0.3647,0.6353,,,,
+cutoff_proportion,problem_solving,Problem solving,46,45,,,,,,,,,,,,,,,20.0,0.4348,0.3021,0.5775
+mean_vs_cutoff,high_worry,Clinical worry,46,50,68.1304,8.6836,18.1304,14.1608,45.0,0.0,2.0879,1563032426615425.5,0.0,68.1304,65.5517,70.7091,1.0,0.0,,,,
+cutoff_proportion,high_worry,Clinical worry,46,50,,,,,,,,,,,,,,,45.0,0.9783,0.8866,0.9962
+mean_vs_cutoff,low_worry,Somatic symptoms,46,50,35.3696,14.3873,-14.6304,-6.897,45.0,0.0,1.0169,893787.0173,0.0,35.3696,31.0971,39.6421,0.0,1.0,,,,
+cutoff_proportion,low_worry,Somatic symptoms,46,50,,,,,,,,,,,,,,,7.0,0.1522,0.0757,0.2822
+mean_vs_cutoff,problem_solving,Problem solving,46,50,44.2174,15.2489,-5.7826,-2.572,45.0,0.0135,0.3792,3.0021,0.3331,44.2174,39.689,48.7458,0.0067,0.9933,,,,
+cutoff_proportion,problem_solving,Problem solving,46,50,,,,,,,,,,,,,,,17.0,0.3696,0.2452,0.514
+mean_vs_cutoff,high_worry,Clinical worry,46,62,68.1304,8.6836,6.1304,4.7882,45.0,0.0,0.706,1101.7095,0.0009,68.1304,65.5517,70.7091,1.0,0.0,,,,
+cutoff_proportion,high_worry,Clinical worry,46,62,,,,,,,,,,,,,,,36.0,0.7826,0.6443,0.8774
+mean_vs_cutoff,low_worry,Somatic symptoms,46,62,35.3696,14.3873,-26.6304,-12.5539,45.0,0.0,1.851,23298765892466.465,0.0,35.3696,31.0971,39.6421,0.0,1.0,,,,
+cutoff_proportion,low_worry,Somatic symptoms,46,62,,,,,,,,,,,,,,,3.0,0.0652,0.0224,0.175
+mean_vs_cutoff,problem_solving,Problem solving,46,62,44.2174,15.2489,-17.7826,-7.9093,45.0,0.0,1.1662,23289346.8387,0.0,44.2174,39.689,48.7458,0.0,1.0,,,,
+cutoff_proportion,problem_solving,Problem solving,46,62,,,,,,,,,,,,,,,7.0,0.1522,0.0757,0.2822

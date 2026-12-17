@@ -1,0 +1,3 @@
+condition,n,age_mean,age_sd,sex_n_Female,sex_percent_Female,sex_n_Male,sex_percent_Male,sex_n_Prefer not to say,sex_percent_Prefer not to say
+worry,61,40.13,11.5,26,42.62,35,57.38,0,0.0
+anhedonia,65,37.86,12.94,35,53.85,29,44.62,1,1.54

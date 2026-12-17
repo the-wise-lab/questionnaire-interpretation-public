@@ -1,0 +1,33 @@
+# Task web app
+task/
+# data/
+questionnaires-standalone/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# uv
+.venv/
+
+# Ruff
+.ruff_cache/
+
+# Results
+results/*.svg
+results/*.png
+
+# Config (likely contains secrets)
+config/
+
+# AI
+.serena/
+.claude
+AGENTS.md
+
+*.docx
+*.pdf
+# Identifiable participant data and re-identification key (never commit)
+data/identifiable/
